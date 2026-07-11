@@ -1,11 +1,19 @@
-<div align="center">
+# Saqib Visuals Portfolio
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+A 3D interactive portfolio for Muhammad Saqib (Saqib Visuals).
 
-  <h1>Built with AI Studio</h2>
+## Features
+- Glassmorphic UI
+- 3D Visual Elements
+- Auto-coder Simulator
+- AI Digital Twin Chatbot
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+## Tech Stack
+- React 18
+- TypeScript
+- Tailwind CSS
+- Vite
+- Framer Motion
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
-
-</div>
+## Deployment
+This project is configured to be deployed on Vercel (see `vercel.json`).

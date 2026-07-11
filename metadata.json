@@ -1,0 +1,8 @@
+{
+  "name": "Saqib Visuals - 3D Cyber Portfolio",
+  "description": "Interactive 3D sci-fi visual art and Web/AI development portfolio for Muhammad Saqib (Saqib Visuals). Beautiful glassmorphic layouts, live 3D robot, and AI chatbot partner.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
