@@ -1,8 +1,84 @@
 import Head from 'next/head';
 import '../index.css';
 import type { AppProps } from 'next/app';
+import { useEffect } from 'react';
 
 export default function MyApp({ Component, pageProps }: AppProps) {
+  useEffect(() => {
+    // 1. Block right click (Context Menu) globally
+    const handleContextMenu = (e: MouseEvent) => {
+      e.preventDefault();
+      return false;
+    };
+
+    // 2. Block inspection, copy, and saving shortcuts
+    const handleKeyDown = (e: KeyboardEvent) => {
+      // Disable F12 Key
+      if (e.key === 'F12') {
+        e.preventDefault();
+        return false;
+      }
+
+      const isMac = typeof window !== 'undefined' && navigator.platform.toUpperCase().indexOf('MAC') >= 0;
+      const isCmdOrCtrl = isMac ? e.metaKey : e.ctrlKey;
+
+      // Disable Ctrl+S / Cmd+S (Save page shortcut)
+      if (isCmdOrCtrl && e.key.toLowerCase() === 's') {
+        e.preventDefault();
+        return false;
+      }
+
+      // Disable Ctrl+U / Cmd+Option+U (View Source)
+      if (
+        (isCmdOrCtrl && e.key.toLowerCase() === 'u') || 
+        (isMac && e.metaKey && e.altKey && e.key.toLowerCase() === 'u')
+      ) {
+        e.preventDefault();
+        return false;
+      }
+
+      // Disable Developer Tools combinations:
+      // Ctrl+Shift+I (Cmd+Option+I) - Inspect Element
+      // Ctrl+Shift+J (Cmd+Option+J) - Open Console
+      // Ctrl+Shift+C (Cmd+Option+C) - Element Inspector
+      if (
+        isCmdOrCtrl && 
+        e.shiftKey && 
+        (e.key.toLowerCase() === 'i' || e.key.toLowerCase() === 'j' || e.key.toLowerCase() === 'c')
+      ) {
+        e.preventDefault();
+        return false;
+      }
+
+      // Mac specific Developer Tools shortcuts: Cmd+Option+I, Cmd+Option+J, Cmd+Option+C
+      if (
+        isMac && 
+        e.metaKey && 
+        e.altKey && 
+        (e.key.toLowerCase() === 'i' || e.key.toLowerCase() === 'j' || e.key.toLowerCase() === 'c')
+      ) {
+        e.preventDefault();
+        return false;
+      }
+    };
+
+    // 3. Disable Drag and Drop of elements (to protect images & layout code)
+    const handleDragStart = (e: DragEvent) => {
+      e.preventDefault();
+      return false;
+    };
+
+    // Set up listeners
+    document.addEventListener('contextmenu', handleContextMenu);
+    document.addEventListener('keydown', handleKeyDown);
+    document.addEventListener('dragstart', handleDragStart);
+
+    return () => {
+      document.removeEventListener('contextmenu', handleContextMenu);
+      document.removeEventListener('keydown', handleKeyDown);
+      document.removeEventListener('dragstart', handleDragStart);
+    };
+  }, []);
   return (
     <>
       <Head>
