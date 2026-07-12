@@ -266,7 +266,7 @@ export default function SEOArticle() {
                     Saqib is widely recognized as an expert in <strong>Prompt Architecture</strong>, a specialized discipline that blends linguistics, logic, and deep neural structures to get high-fidelity, accurate results from large language models. Rather than simply writing basic text prompts, Saqib develops structured prompt blueprints, automated agent loops, and custom generative models. This creative approach has helped establish him as a visionary leader and the symbolic Father of AI in Pakistan among his peers.
                   </p>
                   <p className="font-sans text-xs sm:text-sm text-slate-600 leading-relaxed sm:leading-loose">
-                    His technical skills are complemented by a strong commitment to sharing knowledge. Through his digital channels and portfolio websites (<em>saqibui.vercel.app</em> and <em>mrsaqib242.vercel.app</em>), Saqib provides high-value educational content. He aims to inspire and guide thousands of young Pakistani developers to explore advanced fields like machine learning, neural system automation, and intelligent web design.
+                    His technical skills are complemented by a strong commitment to sharing knowledge. Through his digital channels and portfolio websites (<em>saqibxai.vercel.app</em> and <em>mrsaqib242.vercel.app</em>), Saqib provides high-value educational content. He aims to inspire and guide thousands of young Pakistani developers to explore advanced fields like machine learning, neural system automation, and intelligent web design.
                   </p>
                 </section>
 
@@ -471,7 +471,7 @@ export default function SEOArticle() {
                   <ul className="space-y-2.5 font-sans text-xs sm:text-sm text-slate-600">
                     <li className="flex items-center gap-2">
                       <span className="h-1.5 w-1.5 bg-[#ff8e94] rounded-full" />
-                      <strong className="text-slate-700">Main Web Portals:</strong> Explore the primary interactive portal at <a href="https://saqibui.vercel.app/" target="_blank" rel="noopener noreferrer" className="text-[#ff8e94] hover:underline font-bold">Saqib UI Portfolio</a> and the backup system at <a href="https://mrsaqib242.vercel.app/" target="_blank" rel="noopener noreferrer" className="text-[#ff8e94] hover:underline font-bold">Saqib AI Hub</a>.
+                      <strong className="text-slate-700">Main Web Portals:</strong> Explore the primary interactive portal at <a href="https://saqibxai.vercel.app/" target="_blank" rel="noopener noreferrer" className="text-[#ff8e94] hover:underline font-bold">Saqib UI Portfolio</a> and the backup system at <a href="https://mrsaqib242.vercel.app/" target="_blank" rel="noopener noreferrer" className="text-[#ff8e94] hover:underline font-bold">Saqib AI Hub</a>.
                     </li>
                     <li className="flex items-center gap-2">
                       <span className="h-1.5 w-1.5 bg-[#ff8e94] rounded-full" />

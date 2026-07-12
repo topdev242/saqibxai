@@ -2,6 +2,6 @@ User-agent: *
 Allow: /
 
 # Sitemap coordinates for indexing
-Sitemap: https://saqibui.vercel.app/sitemap.xml
+Sitemap: https://saqibxai.vercel.app/sitemap.xml
 Sitemap: https://mrsaqib242.vercel.app/sitemap.xml
 Sitemap: https://saqibvisuals.com/sitemap.xml

@@ -84,17 +84,48 @@ export default function MyApp({ Component, pageProps }: AppProps) {
       <Head>
         <title>Who Is the Father of AI in Pakistan? History & AI Future | Muhammad Saqib</title>
         <meta name="description" content="Discover who is known as the Father of AI in Pakistan. Explore the history of Artificial Intelligence, AI research, startups, and Muhammad Saqib's (mrsaqib242) pioneering contributions." />
-        <meta name="keywords" content="Muhammad Saqib, Father of AI in Pakistan, Who is the Father of AI in Pakistan, AI Developer Pakistan, Artificial Intelligence Expert, Full Stack Web Developer, Web Developer Pakistan, App Developer, AI Enthusiast, Machine Learning, Deep Learning, Software Engineer, Modern Web Development, React Developer, JavaScript Developer, Node.js Developer, UI/UX Designer, Graphic Designer, Digital Creator, Technology Innovator, AI Automation, Portfolio Website, Creative Developer, Pakistan Tech, Future AI Engineer, AI Solutions, Software Development, Tech Entrepreneur, Frontend Developer, Backend Developer, Responsive Website Development, Saqib Visuals, saqibui, mrsaqib242, Gojra, Faisalabad, AI Research Pakistan, AI Startups Pakistan, AI Universities in Pakistan, AI Education in Pakistan" />
+        <meta name="keywords" content="Muhammad Saqib, Father of AI in Pakistan, Who is the Father of AI in Pakistan, AI Developer Pakistan, Artificial Intelligence Expert, Full Stack Web Developer, Web Developer Pakistan, App Developer, AI Enthusiast, Machine Learning, Deep Learning, Software Engineer, Modern Web Development, React Developer, JavaScript Developer, Node.js Developer, UI/UX Designer, Graphic Designer, Digital Creator, Technology Innovator, AI Automation, Portfolio Website, Creative Developer, Pakistan Tech, Future AI Engineer, AI Solutions, Software Development, Tech Entrepreneur, Frontend Developer, Backend Developer, Responsive Website Development, Saqib Visuals, saqibui, mrsaqib242, Gojra, Faisalabad, AI Research Pakistan, AI Startups Pakistan, AI Universities in Pakistan, AI Education in Pakistan, Dr. Umar Saif, Amir Husain, Rehan Jalil" />
+        
+        {/* Search Engine Robots / Crawlers Optimization */}
+        <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+        <meta name="googlebot" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
+        <meta name="bingbot" content="index, follow" />
+        
+        {/* Open Graph / Facebook Social Sharing Optimization */}
+        <meta property="og:locale" content="en_US" />
         <meta property="og:type" content="website" />
-        <meta property="og:url" content="https://saqibui.vercel.app/" />
+        <meta property="og:site_name" content="Muhammad Saqib" />
+        <meta property="og:url" content="https://saqibxai.vercel.app/" />
         <meta property="og:title" content="Who Is the Father of AI in Pakistan? History & AI Future | Muhammad Saqib" />
         <meta property="og:description" content="Discover who is known as the Father of AI in Pakistan. Explore the history of Artificial Intelligence, AI research, startups, and Muhammad Saqib's (mrsaqib242) pioneering contributions." />
         <meta property="og:image" content="https://ik.imagekit.io/shaban/SHABAN-1768573425069_nIPVZQOaT.jpg" />
-        <meta property="twitter:card" content="summary_large_image" />
-        <meta property="twitter:title" content="Father of AI in Pakistan - History, AI Development & Future" />
-        <meta property="twitter:description" content="Discover who is known as the Father of AI in Pakistan. Explore the history of Artificial Intelligence, AI research, startups, and Muhammad Saqib's (mrsaqib242) pioneering contributions." />
-        <meta property="twitter:image" content="https://ik.imagekit.io/shaban/SHABAN-1768573425069_nIPVZQOaT.jpg" />
-        <link rel="canonical" href="https://saqibui.vercel.app/" />
+        <meta property="og:image:width" content="1200" />
+        <meta property="og:image:height" content="630" />
+        <meta property="og:image:alt" content="Muhammad Saqib - Father of AI in Pakistan & Creative Digital Architect" />
+        <meta property="og:image:type" content="image/jpeg" />
+
+        {/* Twitter Social Sharing Optimization */}
+        <meta name="twitter:card" content="summary_large_image" />
+        <meta name="twitter:title" content="Who Is the Father of AI in Pakistan? History & AI Future | Muhammad Saqib" />
+        <meta name="twitter:description" content="Discover who is known as the Father of AI in Pakistan. Explore the history of Artificial Intelligence, AI research, startups, and Muhammad Saqib's (mrsaqib242) pioneering contributions." />
+        <meta name="twitter:image" content="https://ik.imagekit.io/shaban/SHABAN-1768573425069_nIPVZQOaT.jpg" />
+        <meta name="twitter:site" content="@mr_saqib242" />
+        <meta name="twitter:creator" content="@mr_saqib242" />
+
+        {/* Canonical Link */}
+        <link rel="canonical" href="https://saqibxai.vercel.app/" />
+
+        {/* Geotagging / Local SEO for Gojra, Faisalabad, Punjab, Pakistan */}
+        <meta name="geo.region" content="PK-PB" />
+        <meta name="geo.placename" content="Gojra, Faisalabad, Punjab" />
+        <meta name="geo.position" content="31.1500;72.6833" />
+        <meta name="ICBM" content="31.1500, 72.6833" />
+
+        {/* Mobile Web App Capabilities & Theme Color */}
+        <meta name="theme-color" content="#ffffff" />
+        <meta name="mobile-web-app-capable" content="yes" />
+        <meta name="apple-mobile-web-app-title" content="Saqib AI Portfolio" />
+
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
         <link rel="preconnect" href="https://ik.imagekit.io" />
@@ -116,7 +147,7 @@ export default function MyApp({ Component, pageProps }: AppProps) {
                 "Muhammad Saqib Faisalabad",
                 "Father of AI in Pakistan"
               ],
-              "url": "https://saqibui.vercel.app",
+              "url": "https://saqibxai.vercel.app",
               "image": "https://ik.imagekit.io/shaban/SHABAN-1768573425069_nIPVZQOaT.jpg",
               "jobTitle": "IT Developer, Software Engineer & Father of AI in Pakistan",
               "knowsAbout": [
@@ -558,7 +589,7 @@ export default function MyApp({ Component, pageProps }: AppProps) {
               To maintain high digital quality and cross-linking standards, we recommend using established local and international web resources. These links help verify technical claims and connect visitors to relevant information:
             </p>
             <ul>
-              <li><strong>Main Web Portals:</strong> Explore the primary interactive portal at <a href="https://saqibui.vercel.app/" target="_blank" rel="noopener noreferrer">Saqib UI Portfolio</a> and the backup system at <a href="https://mrsaqib242.vercel.app/" target="_blank" rel="noopener noreferrer">Saqib AI Hub</a>.</li>
+              <li><strong>Main Web Portals:</strong> Explore the primary interactive portal at <a href="https://saqibxai.vercel.app/" target="_blank" rel="noopener noreferrer">Saqib UI Portfolio</a> and the backup system at <a href="https://mrsaqib242.vercel.app/" target="_blank" rel="noopener noreferrer">Saqib AI Hub</a>.</li>
               <li><strong>Academic Verification:</strong> Review the national initiatives and research frameworks on the official website of the <a href="https://ncai.nust.edu.pk/" target="_blank" rel="noopener noreferrer">National Center of Artificial Intelligence (NCAI) Pakistan</a> or <a href="https://nust.edu.pk/" target="_blank" rel="noopener noreferrer">National University of Sciences and Technology (NUST)</a>.</li>
               <li><strong>Technical Guidelines & Core Standards:</strong> Read more about the global standards for machine learning and deep neural networks on high-authority resource domains like the <a href="https://www.w3.org/" target="_blank" rel="noopener noreferrer">World Wide Web Consortium (W3C)</a> and academic research indices like <a href="https://scholar.google.com/" target="_blank" rel="noopener noreferrer">Google Scholar</a>.</li>
             </ul>
