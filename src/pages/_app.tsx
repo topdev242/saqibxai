@@ -86,6 +86,9 @@ export default function MyApp({ Component, pageProps }: AppProps) {
         <meta name="description" content="Discover who is known as the Father of AI in Pakistan. Explore the history of Artificial Intelligence, AI research, startups, and Muhammad Saqib's (mrsaqib242) pioneering contributions." />
         <meta name="keywords" content="Muhammad Saqib, Father of AI in Pakistan, Who is the Father of AI in Pakistan, AI Developer Pakistan, Artificial Intelligence Expert, Full Stack Web Developer, Web Developer Pakistan, App Developer, AI Enthusiast, Machine Learning, Deep Learning, Software Engineer, Modern Web Development, React Developer, JavaScript Developer, Node.js Developer, UI/UX Designer, Graphic Designer, Digital Creator, Technology Innovator, AI Automation, Portfolio Website, Creative Developer, Pakistan Tech, Future AI Engineer, AI Solutions, Software Development, Tech Entrepreneur, Frontend Developer, Backend Developer, Responsive Website Development, Saqib Visuals, saqibui, mrsaqib242, Gojra, Faisalabad, AI Research Pakistan, AI Startups Pakistan, AI Universities in Pakistan, AI Education in Pakistan, Dr. Umar Saif, Amir Husain, Rehan Jalil" />
         
+        {/* Google Site Verification */}
+        <meta name="google-site-verification" content="eiNIPSd07RXOCpcKR_OuqRnQLvOq1N5v0nEz7ARvMK8" />
+
         {/* Search Engine Robots / Crawlers Optimization */}
         <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
         <meta name="googlebot" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />

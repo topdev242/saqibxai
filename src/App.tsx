@@ -14,6 +14,7 @@ import Footer from './components/Footer';
 import ScrollTypewriter from './components/ScrollTypewriter';
 import AutoCoder from './components/AutoCoder';
 import Roadmap from './components/Roadmap';
+import ProjectRoadmap from './components/ProjectRoadmap';
 import { PERSONAL_INFO } from './data';
 import { Award } from 'lucide-react';
 import LivePreviewEmbed from './components/LivePreviewEmbed';
@@ -259,6 +260,11 @@ export default function App() {
         {/* SECTION 3.5: AMAZING NEW AUTO-CODING ENGINE SIMULATOR */}
         <motion.div initial="hidden" whileInView="visible" viewport={{ once: false, margin: "-100px" }} variants={fadeInUp}>
           <AutoCoder />
+        </motion.div>
+
+        {/* SECTION 3.7: PORTFOLIO PROJECT MILESTONES ROADMAP */}
+        <motion.div initial="hidden" whileInView="visible" viewport={{ once: false, margin: "-100px" }} variants={fadeInUp}>
+          <ProjectRoadmap />
         </motion.div>
 
         {/* SECTION 3.75: HIGHLY INTERACTIVE FULL-STACK DEVELOPER ROADMAP 2026 */}
